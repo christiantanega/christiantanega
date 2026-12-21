@@ -1,0 +1,96 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="400" viewBox="0 0 320 100" shape-rendering="crispEdges">
+  <title>Christian Tanega — Software Developer</title>
+  <defs>
+    <radialGradient id="sky" cx=".77" cy=".63" r=".8">
+      <stop stop-color="#87c7dc"/><stop offset=".23" stop-color="#3a6689"/>
+      <stop offset=".54" stop-color="#1c304e"/><stop offset="1" stop-color="#080e20"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#fff"/><stop offset=".24" stop-color="#a3ecff" stop-opacity=".74"/>
+      <stop offset="1" stop-color="#87dfff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="arch" d="M0 100V28h3v-5h3v-4h4v-4h5v-3h4V9h3V6h3v3h3v3h4v3h5v4h4v4h3v5h3v72h-8V34h-2v-6h-3v-4h-4v-4h-4v-3h-5v3h-4v4h-4v4h-3v6H8v66z"/>
+    <g id="vine">
+      <path d="M0 0h1v12h2v11H2V13H0zM0 8h-3V5h-2v5h3v2h2zM1 5h3V2h2v5H4v2H1zM3 16h2v-3h2v5H5v2H3zM2 20h-3v-3h-2v5h3v2h2zM2 24h2v3H2z"/>
+    </g>
+    <g id="grass">
+      <path d="M0 0v-5h-2v-4h-2v-2h3v2h2v4h1v-8h2v-4h2v4H5v8h2v-4h3v-2h3v2h-2v2H9v4H7v3z"/>
+    </g>
+    <path id="wing" d="M0 0h-4v-2h-3v-2h-6v1h-2v3h2v1h2v-2h-2v-1h5v2h2v2h-5v1h-6V2h-4V1h-7V0h-9v1h-7v1h15v1h7v1h7v1h6V4h5V3h4z"/>
+    <path id="star" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <g id="name" fill-rule="evenodd">
+      <path d="M1 0h3v1H1v5h3v1H1V6H0V1h1zM4 1h1v1H4zM4 5h1v1H4z"/>
+      <path d="M6 0h1v3h3V0h1v7h-1V4H7v3H6z"/>
+      <path d="M12 0h4v1h1v2h-1v1h-1v1h1v1h1v1h-1V6h-1V5h-1V4h-1v3h-1zM13 1v2h3V1z"/>
+      <path id="i" d="M18 0h5v1h-2v5h2v1h-5V6h2V1h-2z"/>
+      <path d="M25 0h4v1h-4v2h3v1h1v2h-1v1h-4V6h4V4h-3V3h-1V1h1z"/>
+      <path id="t" d="M30 0h5v1h-2v6h-1V1h-2z"/>
+      <use xlink:href="#i" x="18"/>
+      <path id="a" d="M42 7V1h1V0h3v1h1v6h-1V4h-3v3zM43 1v2h3V1z"/>
+      <path id="n" d="M48 7V0h1v2h1v1h1v1h1V0h1v7h-1V5h-1V4h-1V3h-1v4z"/>
+      <use xlink:href="#t" x="28"/><use xlink:href="#a" x="22"/><use xlink:href="#n" x="22"/>
+      <path d="M76 0h5v1h-4v2h3v1h-3v2h4v1h-5zM83 0h4v1h-4v5h3V4h-2V3h3v4h-4V6h-1V1h1z"/>
+      <use xlink:href="#a" x="46"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h320v100H0z"/>
+  <g fill="#12213d" opacity=".34">
+    <use xlink:href="#arch" x="4" y="-8"/><use xlink:href="#arch" x="45" y="-8"/>
+    <use xlink:href="#arch" x="86" y="-8"/><use xlink:href="#arch" x="127" y="-8"/>
+    <use xlink:href="#arch" x="168" y="-8"/><use xlink:href="#arch" x="209" y="-8"/>
+    <use xlink:href="#arch" x="250" y="-8"/><use xlink:href="#arch" x="291" y="-8"/>
+  </g>
+  <path fill="#b5e9fc" opacity=".09" d="M244 0h18l-57 100h-33zM267 0h6l-52 100h-9zM283 0h10l-39 100h-20z"/>
+  <path fill="#10213b" opacity=".7" d="M0 0h320v10h-16v-7h-82v4h-7v6h-6v9h-3v54h4v4h3v20h-27V80h3v-4h4V22h-3v-9h-6V7h-7V3H0z"/>
+  <path fill="#0b162c" d="M0 0h320v36h-5v-9h-5v-8h-6v-6h-8V9h-15V6h-25V3h-32v3h-12v5h-9v6h-9v-4h-6V9h-13V6h-21V4H87v2H62v3H35v4H24v6H13v9H8v12H0z"/>
+  <g fill="#080f21">
+    <use xlink:href="#vine" x="15" y="10"/><use xlink:href="#vine" x="29" y="2"/>
+    <use xlink:href="#vine" x="40" y="-9"/><use xlink:href="#vine" x="56" y="-13"/>
+    <use xlink:href="#vine" x="171" y="-7"/><use xlink:href="#vine" x="187" y="-2"/>
+    <use xlink:href="#vine" x="202" y="8"/><use xlink:href="#vine" x="211" y="-4"/>
+    <use xlink:href="#vine" x="294" y="-6"/><use xlink:href="#vine" x="311" y="12"/>
+  </g>
+  <g fill="#c3efff">
+    <use xlink:href="#star" x="47" y="26"/><use xlink:href="#star" x="162" y="66"/>
+    <use xlink:href="#star" x="227" y="34"/><use xlink:href="#star" x="267" y="48"/>
+    <path d="M13 51h1v1h-1zM28 65h1v1h-1zM52 73h2v2h-2zM71 17h1v1h-1zM90 32h1v1h-1zM134 13h1v1h-1zM153 29h2v2h-2zM185 56h1v1h-1zM180 73h2v2h-2zM212 48h2v2h-2zM219 65h1v1h-1zM234 18h1v1h-1zM256 16h2v2h-2zM270 24h1v1h-1zM262 67h2v2h-2zM275 76h1v1h-1zM301 52h2v2h-2zM308 64h1v1h-1z"/>
+  </g>
+  <!-- Silver crest -->
+  <g fill="#c5e6fa">
+    <use xlink:href="#wing" x="100" y="23"/>
+    <use xlink:href="#wing" transform="translate(108 23) scale(-1 1)"/>
+    <path d="M103 13h2v4h2v-2h2v4h-2v3h-1v4h-1v3h-2v-3h-1v-4h-1v-3h-2v-4h2v2h2z"/>
+  </g>
+  <use xlink:href="#name" transform="translate(11 39) scale(2)" fill="#050a17"/>
+  <use xlink:href="#name" transform="translate(11 37) scale(2)" fill="#effaff"/>
+  <text x="104" y="65" fill="#bee3fa" font-family="monospace" font-size="8" font-weight="bold" letter-spacing="1" text-anchor="middle">SOFTWARE DEVELOPER</text>
+  <path fill="#97bbd9" d="M67 75h30v-1h3v3h-3v-1H67zM141 75h-30v-1h-3v3h3v-1h30zM104 73l3 3-3 3-3-3z"/>
+  <!-- Iron lantern -->
+  <circle fill="url(#halo)" cx="284" cy="37" r="25"/>
+  <path fill="#091226" d="M282 86V54h-2v-4h-2v-3h-2V32h-2v-3h4v-2h3v-3h2v-6h2v6h2v3h3v2h4v3h-2v15h-2v3h-2v4h-2v32zM278 84v-6h2v-4h8v4h2v6z"/>
+  <path fill="#ddfbff" d="M278 32h12v12h-2v3h-8v-3h-2z"/>
+  <path fill="#6da2bf" d="M281 32h1v13h-1zM286 32h1v13h-1zM283 55h1v18h-1z"/>
+  <circle fill="url(#halo)" cx="284" cy="39" r="12"/>
+  <!-- The Knight: nail, legs and windblown cloak -->
+  <path fill="#080d1c" d="M240 63h13v15h-2v6h-3v-7h-3v7h-3v-6h-2zM249 64l17 17-21-12z"/>
+  <path fill="#c2d6ed" d="M251 67l12 12-15-10z"/>
+  <path fill="#0b1124" d="M239 60h13v6h3v4h2v5h-4v-2h-4v3h-6v-2h-5v3h-7v-2h-8v-3h4v-3h-5v-3h-5v-4h6v2h8v-2h8z"/>
+  <path fill="#43517c" d="M239 62h10v4h-5v2h-6v2h-6v-2h-6v-2h8v-2h5zM242 68h3v3h-3v2h-5v2h-8v-2h5v-2h5v-2h3zM249 66h3v3h2v3h-3v-2h-2z"/>
+  <path fill="#778cb1" d="M227 66h9v-2h5v2h-4v2h-10zM241 70h2v1h-2v2h-5v-1h5z"/>
+  <!-- Horns and mask -->
+  <path fill="#0a1020" d="M235 46h-2V35h2v-4h3v-3h4v6h-2v7h3v2h7v-2h3v-7h-2v-6h4v3h3v4h2v11h-2v4h1v8h-2v3h-4v2h-13v-2h-4v-3h-2v-8h1z"/>
+  <path fill="#b0c6e3" d="M236 45h-1v-9h2v-4h2v-2h2v3h-2v9h3v2h9v-2h3v-9h-2v-3h2v2h2v4h2v9h-2v5h1v8h-2v2h-3v1h-11v-1h-3v-2h-2v-8h1z"/>
+  <path fill="#f4fdff" d="M236 43v-7h2v-3h1v10h3v2h10v-2h3v-9h1v3h1v7h-2v5h1v8h-2v2h-12v-2h-3V47h-2v-4z"/>
+  <path fill="#070b16" d="M242 51h1v-1h3v1h1v5h-1v1h-3v-1h-1zM252 51h1v-1h2v1h1v5h-1v1h-2v-1h-1z"/>
+  <!-- Broken stone ledge and foreground foliage -->
+  <path fill="#070d1c" d="M0 74h7v4h11v5h18v4h26v4h66v-2h23v-4h24v-4h21v5h27v-3h74v-5h13v-8h10v30H0z"/>
+  <path fill="#425c7c" d="M202 86h19v2h-19zM224 84h15v2h-15zM241 84h21v2h-21zM264 84h17v2h-17zM283 84h14v2h-14z"/>
+  <path fill="#1c2c48" d="M204 88h16v4h-16zM224 86h15v5h-15zM241 86h21v5h-21zM264 86h17v5h-17zM283 86h14v5h-14zM215 94h17v4h-17zM235 93h16v5h-16zM254 93h18v5h-18z"/>
+  <g fill="#070d1c">
+    <use xlink:href="#grass" x="6" y="80"/><use xlink:href="#grass" x="17" y="85"/>
+    <use xlink:href="#grass" x="36" y="91"/><use xlink:href="#grass" x="146" y="93"/>
+    <use xlink:href="#grass" x="184" y="84"/><use xlink:href="#grass" x="211" y="88"/>
+    <use xlink:href="#grass" x="298" y="84"/><use xlink:href="#grass" x="311" y="76"/>
+  </g>
+</svg>
+
