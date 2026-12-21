@@ -1,6 +1,5 @@
 ![Christian Tanega — Software Developer. The Knight stands beside a glowing lantern in the blue ruins of Hallownest.](./hallownest.svg)
 
-I build web apps for small teams. I’m especially interested in the details that matter on a busy day, like what happens when two cashiers try to sell the last cookie.
 
 <p align="center">
   <img src="./profile/divider.svg" width="100%" alt="">
