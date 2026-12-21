@@ -92,5 +92,6 @@
     <use xlink:href="#grass" x="184" y="84"/><use xlink:href="#grass" x="211" y="88"/>
     <use xlink:href="#grass" x="298" y="84"/><use xlink:href="#grass" x="311" y="76"/>
   </g>
+  <rect width="320" height="100" fill="#080b16" opacity=".12"/>
 </svg>
 
