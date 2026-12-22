@@ -6,7 +6,7 @@
 
 <p>I build web apps that help people book appointments, track sales, and manage client projects.</p>
 
-<img src="./cyberpunk/character.svg" width="100%" alt="GitHub snapshot, December 21, 2026: 95 contributions over the past year, 10 public repositories, 9 projects.">
+<img src="./cyberpunk/character.svg" width="100%" alt="Character stats: GitHub contributions over the past year, public repositories, original projects and top project languages.">
 
 <img src="./cyberpunk/deck.svg" width="100%" alt="Cyberdeck — Python, Flask, SQLite, JavaScript, HTML and CSS.">
 
