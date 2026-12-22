@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 192">
+  <title>Character · GitHub activity for the year ending December 21, 2026</title>
+  <defs>
+    <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#79233a" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path fill="#120d19" d="M0 0h1000v192H0z"/>
+  <path fill="#ff5362" d="M0 0h280l-14 14H0zm286 0h9l-14 14h-9zm15 0h9l-14 14h-9z"/>
+  <path stroke="#993348" fill="none" d="M317 3h683M0 189h1000M183 65v104m274-104v66m260-66v66"/>
+  <g font-family="monospace" font-weight="bold" font-size="21">
+    <text x="26" y="45" fill="#ff5766" letter-spacing="3">CHARACTER</text>
+    <text x="973" y="45" fill="#ff7882" text-anchor="end">GITHUB // YEAR ENDING 21 DEC 2026</text>
+    <g transform="translate(95 117)">
+      <path fill="url(#stripe)" stroke="#f34b61" d="M-66-32l20-20h112v84L46 52H-66z"/>
+      <path fill="#170f1c" stroke="#ff5362" stroke-width="4" d="M-36-23l17-17h38l17 17V9L22 17v13L12 40h-24l-10-10V17L-36 9z"/>
+      <path fill="#ff5362" d="M-28-14l24 9v8h-18l-6-6zm56 0L4-5v8h18l6-6zM0 6l7 10H-7z"/>
+      <path stroke="#ff5362" stroke-width="4" d="M-9 24v14M0 24v16m9-16v14M-47-20h11m72 0h11"/>
+    </g>
+    <g fill="#fcee09" font-size="48" text-anchor="middle">
+      <text x="320" y="103">95</text><text x="586" y="103">10</text><text x="846" y="103">09</text>
+    </g>
+    <g fill="#72f8ff" text-anchor="middle">
+      <text x="320" y="132">CONTRIBUTIONS</text><text x="586" y="132">PUBLIC REPOS</text><text x="846" y="132">PROJECTS</text>
+    </g>
+    <path stroke-width="9" stroke="#58efff" d="M209 161h183"/>
+    <path stroke-width="9" stroke="#ff5362" d="M397 161h136"/>
+    <path stroke-width="9" stroke="#fcee09" d="M538 161h89"/>
+    <text x="652" y="168" font-size="19" fill="#58efff">JS 04<tspan dx="22" fill="#ff7882">PYTHON 03</tspan><tspan dx="22" fill="#fcee09">CSS 02</tspan></text>
+  </g>
+</svg>

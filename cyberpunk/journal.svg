@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 63">
+  <title>Journal · Select a gig to open its repository</title>
+  <path fill="#120d19" d="M0 0h1000v63H0z"/>
+  <path fill="#ff5362" d="M0 0h220l-14 14H0zm226 0h9l-14 14h-9zm15 0h9l-14 14h-9z"/>
+  <path stroke="#993348" d="M257 3h743"/>
+  <g font-family="monospace" font-size="21" font-weight="bold">
+    <text x="26" y="45" fill="#ff5766" letter-spacing="3">JOURNAL // 09 GIGS</text>
+    <text x="973" y="45" fill="#64faff" text-anchor="end">SELECT GIG TO OPEN REPO ↗</text>
+  </g>
+</svg>

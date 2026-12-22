@@ -1,27 +1,28 @@
-![Christian Tanega — Software Developer. The Knight stands beside a glowing lantern in the blue ruins of Hallownest.](./hallownest.svg)
+<img src="./cyberpunk/night-city.svg" width="100%" alt="Christian Tanega — Software Developer. Night City at sundown.">
 
+<h3>Hi, I’m Christian.</h3>
+
+<p>I’m a <strong>software developer</strong> studying <strong>Computer Science</strong> at De La Salle University in Manila.</p>
+
+<p>I build web apps that help people book appointments, track sales, and manage client projects.</p>
+
+<img src="./cyberpunk/character.svg" width="100%" alt="GitHub snapshot, December 21, 2026: 95 contributions over the past year, 10 public repositories, 9 projects.">
+
+<img src="./cyberpunk/deck.svg" width="100%" alt="Cyberdeck — Python, Flask, SQLite, JavaScript, HTML and CSS.">
+
+<img src="./cyberpunk/journal.svg" width="100%" alt="Journal - select a gig to open its repository">
 
 <p align="center">
-  <img src="./profile/divider.svg" width="100%" alt="">
-  <img src="./profile/skills.svg" width="100%" alt="Python, Flask, SQLite, JavaScript, HTML, CSS">
+  <a href='https://github.com/christiantanega/Cookie-POS'><img src='./cyberpunk/gig-01.svg' width='265' alt='Cookie POS - Bakery checkout and stock tracking'></a>
+  <a href='https://github.com/christiantanega/Briefroom'><img src='./cyberpunk/gig-02.svg' width='265' alt='Briefroom - Private workspaces for client projects'></a>
+  <a href='https://github.com/christiantanega/Channel-Ledger'><img src='./cyberpunk/gig-03.svg' width='265' alt='Channel Ledger - Compare profits across marketplaces'></a>
+  <a href='https://github.com/christiantanega/Something-Phone'><img src='./cyberpunk/gig-04.svg' width='265' alt='Something Phone - Customize a phone in 3D'></a>
+  <a href='https://github.com/christiantanega/Everwell-Clinic'><img src='./cyberpunk/gig-05.svg' width='265' alt='Everwell Clinic - Book and review clinic appointments'></a>
+  <a href='https://github.com/christiantanega/Folio'><img src='./cyberpunk/gig-06.svg' width='265' alt='Folio - Track orders and analyze sales'></a>
+  <a href='https://github.com/christiantanega/Stack-House'><img src='./cyberpunk/gig-07.svg' width='265' alt='Stack House - Build and order a custom burger'></a>
+  <a href='https://github.com/christiantanega/Papertrail'><img src='./cyberpunk/gig-08.svg' width='265' alt='Papertrail - Turn CSV files into financial reports'></a>
+  <a href='https://github.com/christiantanega/The-Kitchen'><img src='./cyberpunk/gig-09.svg' width='265' alt='The Kitchen - Reserve a pickleball court'></a>
 </p>
 
-<img src="./profile/stats.svg" width="100%" alt="GitHub snapshot, December 21, 2026: 95 contributions over the past year, 10 public repositories and 9 projects. Primary languages: JavaScript 4, Python 3, CSS 2.">
 
-<img src="./profile/divider.svg" width="100%" alt="">
-
-<h3 align="center">Project Select</h3>
-
-<p align="center">
-  <a href="https://github.com/christiantanega/Cookie-POS"><img src="./profile/amber.svg" width="265" alt="Cookie POS — Bakery checkout and stock tracking"></a>
-  <a href="https://github.com/christiantanega/Briefroom"><img src="./profile/veil.svg" width="265" alt="Briefroom — Private client workspaces"></a>
-  <a href="https://github.com/christiantanega/Channel-Ledger"><img src="./profile/tide.svg" width="265" alt="Channel Ledger — Marketplace profit comparisons"></a>
-  <a href="https://github.com/christiantanega/Something-Phone"><img src="./profile/carapace.svg" width="265" alt="Something Phone — Interactive 3D phone configurator"></a>
-  <a href="https://github.com/christiantanega/Everwell-Clinic"><img src="./profile/bloom.svg" width="265" alt="Everwell Clinic — Appointment booking and review"></a>
-  <a href="https://github.com/christiantanega/Folio"><img src="./profile/scarab.svg" width="265" alt="Folio — Order tracking and sales analysis"></a>
-  <a href="https://github.com/christiantanega/Stack-House"><img src="./profile/ember.svg" width="265" alt="Stack House — Custom burger ordering"></a>
-  <a href="https://github.com/christiantanega/Papertrail"><img src="./profile/iris.svg" width="265" alt="Papertrail — Printable financial reports from CSV files"></a>
-  <a href="https://github.com/christiantanega/The-Kitchen"><img src="./profile/grove.svg" width="265" alt="The Kitchen — Pickleball court reservations"></a>
-</p>
-
-[Connect on LinkedIn](https://www.linkedin.com/in/christian-joseph-tanega-8a8164457/)
+<a href="https://www.linkedin.com/in/christian-joseph-tanega-8a8164457/"><img src="./cyberpunk/call.svg" width="100%" alt="Have a project in mind, a job opportunity, or just want to say hello? Connect with Christian on LinkedIn."></a>

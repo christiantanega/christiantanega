@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 184">
+  <title>Channel Ledger</title>
+  <path fill="#160f1d" stroke="#ff5566" stroke-width="2" d="M1 1h318v160l-22 22H1z"/>
+  <path fill="#ff5566" d="M0 0h90L80 10H0zm96 0h9L95 10h-9zm209 184 15-15v15z"/>
+  <path transform="translate(19 21) scale(.9)" d="M4 4v39h40M12 36V25h5v11m7 0V19h5v17m7 0V13h5v23M10 17L22 9l6 2 11-8" stroke="#ff5566" stroke-width="3.5" fill="none"/>
+  <path stroke="#5cfaff" stroke-width="3" fill="none" d="M273 50l22-22m-20 0h20v20"/>
+  <g font-family="monospace" font-weight="bold">
+    <text x="77" y="49" fill="#ff5566" font-size="18" letter-spacing="2">GIG / 03</text>
+    <text x="19" y="96" fill="#64faff" font-size="27">Channel Ledger</text>
+  </g>
+  <g font-family="sans-serif" font-size="21" fill="#e6dce5">
+    <text x="20" y="130">Compare profits</text><text x="20" y="156">across marketplaces</text>
+  </g>
+</svg>

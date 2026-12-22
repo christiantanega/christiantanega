@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 138">
+  <title>Holo call · Connect on LinkedIn</title>
+  <path fill="#120d19" d="M0 0h1000v138H0z"/>
+  <path fill="#ff5362" d="M0 0h215l-14 14H0zm221 0h9l-14 14h-9zm15 0h9l-14 14h-9z"/>
+  <path stroke="#993348" d="M252 3h748M0 135h1000"/>
+  <path stroke="#ff5362" fill="none" stroke-width="3" d="M26 54V31h23m46 0h23v23m0 32v23H95m-46 0H26V86"/>
+  <path fill="#ff5869" d="M46 50l11-9 14 17-8 9q5 10 15 14l8-9 18 13-9 12Q60 95 46 50"/>
+  <path stroke="#ff5869" fill="none" stroke-width="3" d="M77 42q23 2 25 24M77 51q14 2 16 15"/>
+  <g font-family="monospace" font-weight="bold">
+    <text x="147" y="51" font-size="21" letter-spacing="3" fill="#ff6878">HOLO CALL // CHRISTIAN TANEGA</text>
+    <path fill="#62faff" d="M696 36h278v57l-15 15H696z"/>
+    <text x="718" y="81" font-size="23" fill="#10111a">OPEN LINKEDIN</text>
+    <path stroke="#10111a" stroke-width="4" fill="none" d="M922 84l24-24m-22 0h22v22"/>
+  </g>
+  <text x="147" y="85" font-family="sans-serif" font-size="23" fill="#f0e0eb">Have a project in mind, a job opportunity,</text>
+  <text x="147" y="113" font-family="sans-serif" font-size="23" fill="#f0e0eb">or just want to say hello?</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 350">
+  <title>Christian Tanega · Software Developer</title>
+  <defs>
+    <radialGradient id="sky" cx="80%" cy="59%" r="57%">
+      <stop stop-color="#ff9461"/><stop offset=".29" stop-color="#de254b"/><stop offset=".58" stop-color="#56143b"/><stop offset="1" stop-color="#100e1c"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fff59b"/><stop offset="1" stop-color="#ff5045"/>
+    </linearGradient>
+    <pattern id="windows" width="23" height="33" patternUnits="userSpaceOnUse">
+      <path fill="#271632" d="M0 0h23v33H0z"/>
+      <path stroke="#fc5264" stroke-width="2" d="M1 4h6m3 0h2M3 12h4m9 8h6M1 28h10"/>
+      <path stroke="#71ecff" d="M13 12h8M2 20h3"/>
+    </pattern>
+    <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path stroke="#15091e" opacity=".26" d="M0 0h4"/>
+    </pattern>
+    <g id="tower">
+      <path fill="#100e23" d="M0 0v-151h6v-19h9v-7h25v12h8v32h7V0"/>
+      <path fill="url(#windows)" d="M3-146h15V0H3zm21-24h12v93H24zm17 48h9V0h-9z"/>
+      <path stroke="#ff3260" stroke-width="2" d="M6-157h15v92m10-116v-34m5 38v-20"/>
+      <path stroke="#55efff" stroke-width="3" d="M47-151v15M0-97h14m-14 5h14"/>
+    </g>
+    <g id="name" fill-rule="evenodd">
+      <!-- Two lines of cut vinyl lettering, drawn on a 50 x 70 grid. -->
+      <path d="M51 0H12L0 12v58h43l8-13H15V14h28z
+        M57 0h15v27h20V0h15v70H92V41H72v29H57z
+        M114 0h43l8 8v27l-11 8 16 27h-18l-16-30h-7v30h-15z M129 13v15h21V13z
+        M174 0h15v70h-15z M248 0h-42l-10 10v23l8 8h28v16h-36v13h42l10-10V35l-8-8h-29V14h29z
+        M252 0h62l-10 14h-17v56h-15V14h-20z M317 0h15v70h-15z
+        M339 70V13l13-13h38v70h-15V45h-21v25z M354 14v18h21V14z
+        M397 70V0h15l22 40V0h14v70h-15l-22-39v39z"/>
+      <path transform="translate(0 77) scale(1.32 1)" d="M-31 0h92l-10 14H33v56H17V14H-9z
+        M58 70V13L71 0h38v70H94V45H73v25z M73 14v18h21V14z
+        M116 70V0h15l22 40V0h14v70h-15l-22-39v39z
+        M174 0h53l-9 14h-29v13h30l-8 13h-22v17h36l-9 13h-42z
+        M283 0h-39l-12 12v58h51V27h-25v13h11v17h-22V14h28z
+        M288 70V13l13-13h38v70h-15V45h-21v25z M303 14v18h21V14z"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1000v350H0z"/>
+  <circle cx="787" cy="153" r="111" fill="url(#sun)"/>
+  <path fill="#ee4555" d="M620 116h325l-244 3zm27 23h273v4H647zm-4 21h289v6H643zm0 23h289v9H643z"/>
+  <path fill="#77183f" d="M460 290v-65h82v-22h23v-39h29v-31h13v54h38v-23h17v-45h15v68h13v-21h35v34h12v-87h19v-8h8v78h25v-40h15v15h28v-35h12V84h14v75h49V290"/>
+  <use href="#tower" transform="translate(604 318) scale(.83 .92)"/>
+  <use href="#tower" transform="translate(802 318) scale(.78 .78)"/>
+  <use href="#tower" transform="translate(875 318) scale(1.28 1.48)"/>
+  <path fill="#120e23" d="M496 319v-64h48v-31h29v-16h31v104h63V109l14-12V76h36v22l15 12v97h23v19h43v93"/>
+  <path fill="url(#windows)" d="M675 117h13v165h-13zm30-9h21v175h-21zm-145 129h36v73h-36zm180 0h48v55h-48z"/>
+  <path stroke="#ff385e" fill="none" stroke-width="3" d="M684 91h30m-30-6h30m-18-11V23m9 51V51m-38 70v83m64-84v59"/>
+  <path stroke="#58f9ff" stroke-width="4" d="M697 113v89m12-3h14m-14 6h14m-14 6h14"/>
+  <path fill="#0a0a15" d="M420 350v-52h166v-38h18v-23h42v36h32v27h86v-43h32v-9h40v-34h26v62h36v-36h49V79h14V46h39v304"/>
+  <path stroke="#ff3657" stroke-width="4" d="M618 244v14m6-14v14m6-14v14m6-14v14m213-33v37m110-156v76m9-76v76m9-76v76"/>
+  <path fill="#0a0916" d="M479 322l521-140v26L479 338z"/>
+  <path stroke="#ff345b" stroke-width="3" d="M543 305l457-123"/>
+  <path stroke="#ffca7a" stroke-width="2" d="M798 233l49-13m6-2 8-2m-147 39 26-7"/>
+  <path fill="#140e22" d="M744 82l27-9 9-7h21l15 6 27 2-13 6-23 1-8 5h-31l-6-4z"/>
+  <path stroke="#fffeba" stroke-width="2" d="M777 75h20m16 2h7"/>
+  <path fill="#ff4563" d="M825 75l124-6-125 9z"/>
+  <path fill="url(#lines)" d="M0 0h1000v350H0z"/>
+  <g transform="translate(98 73) skewX(-16) scale(1.12 1.14)">
+    <use href="#name" x="4" y="4" fill="#00dceb"/>
+    <use href="#name" fill="#fcee09"/>
+    <path fill="#100e1c" d="M-9 48h171l-173 3zm276 46h213l-213 3zM42 130h191l-201 3z"/>
+    <path fill="#fcee09" d="M303 18h178l-176 3zM56 135h-84l91-4zm342-135h88l-87 5z"/>
+  </g>
+  <g font-family="monospace" font-weight="bold">
+    <text x="42" y="39" font-size="16" fill="#ff5264" letter-spacing="2">NC // PERSONNEL FILE</text>
+    <text x="49" y="281" fill="#50f7ff" font-size="24" letter-spacing="5">SOFTWARE DEVELOPER</text>
+    <text x="951" y="323" text-anchor="end" fill="#ff5869" font-size="16" letter-spacing="3">NIGHT CITY   /   2077</text>
+  </g>
+  <path fill="#fcee09" d="M0 332h254l18 18H0zm266 0h10l18 18h-10zm21 0h10l18 18h-10zM772 0h228v13H785z"/>
+</svg>
