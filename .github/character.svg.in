@@ -9,7 +9,7 @@
   <path fill="#ff5362" d="M0 0h280l-14 14H0zm286 0h9l-14 14h-9zm15 0h9l-14 14h-9z"/>
   <path stroke="#993348" fill="none" d="M317 3h683M0 313h1000M183 65v89m274-89v89m260-89v89M26 171h948M749 187v109"/>
   <g font-family="monospace" font-weight="bold" font-size="21">
-    <text x="26" y="45" fill="#ff5766" letter-spacing="3">CHARACTER</text>
+    <text x="26" y="45" fill="#ff5766" letter-spacing="3">PROFILE</text>
     <text x="973" y="45" fill="#ff7882" text-anchor="end">GITHUB // SYNC $date</text>
     <g transform="translate(95 107) scale(.9)">
       <path fill="url(#stripe)" stroke="#f34b61" d="M-66-32l20-20h112v84L46 52H-66z"/>
