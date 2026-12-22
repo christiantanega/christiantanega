@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 78">
+  <title>Hi, I’m Christian.</title>
+  <path fill="#120d19" d="M0 0h1000v78H0z"/>
+  <path fill="#ff5362" d="M0 0h233l-14 14H0zm239 0h9l-14 14h-9zm15 0h9l-14 14h-9z"/>
+  <path stroke="#993348" d="M270 3h730M0 77h1000"/>
+  <path fill="none" stroke="#ff5362" stroke-width="5" d="M27 32l14 13-14 13m19 0h18"/>
+  <g font-family="monospace" font-weight="bold">
+    <text x="86" y="56" font-size="36" fill="#72f8ff" textLength="384" lengthAdjust="spacingAndGlyphs">Hi, I’m Christian.</text>
+    <text x="973" y="53" font-size="21" fill="#ff7882" text-anchor="end" letter-spacing="2">BIO // MANILA, PH</text>
+  </g>
+  <path fill="#fcee09" d="M476 31h13v29h-13z"/>
+  <path stroke="#993348" d="M532 45h174l10-10h14"/>
+</svg>

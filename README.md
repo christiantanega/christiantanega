@@ -1,10 +1,8 @@
 <img src="./cyberpunk/night-city.svg" width="100%" alt="Christian Tanega — Software Developer. Night City at sundown.">
 
-<h3>Hi, I’m Christian.</h3>
+<img src="./cyberpunk/intro.svg" width="100%" alt="Hi, I’m Christian.">
 
-<p>I’m a <strong>software developer</strong> studying <strong>Computer Science</strong> at De La Salle University in Manila.</p>
-
-<p>I build web apps that help people book appointments, track sales, and manage client projects.</p>
+<p>I’m a <strong>software developer</strong> studying <strong>Computer Science</strong> at De La Salle University in Manila. I build web apps that help people book appointments, track sales, and manage client projects.</p>
 
 <img src="./cyberpunk/character.svg" width="100%" alt="Profile stats: GitHub contributions this calendar year, public repositories, original projects and top project languages.">
 
