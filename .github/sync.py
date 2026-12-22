@@ -7,13 +7,15 @@ from pathlib import Path
 from string import Template
 
 owner = "christiantanega"
+today = datetime.now(timezone(timedelta(hours=8))).date()
+year = today.year
 query = """
-query($login: String!, $cursor: String) {
+query($login: String!, $cursor: String, $start: DateTime!, $end: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $start, to: $end) {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { weekday contributionCount contributionLevel } }
+        weeks { contributionDays { date weekday contributionCount contributionLevel } }
       }
     }
     repositories(first: 100, after: $cursor, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
@@ -23,7 +25,8 @@ query($login: String!, $cursor: String) {
     }
   }
 }"""
-args = ["gh", "api", "graphql", "-f", f"login={owner}", "-f", f"query={query}"]
+args = ["gh", "api", "graphql", "-f", f"login={owner}", "-f", f"query={query}",
+        "-f", f"start={year}-01-01T00:00:00Z", "-f", f"end={year}-12-31T23:59:59Z"]
 repos = []
 cursor = []
 while True:
@@ -48,19 +51,20 @@ levels = {"NONE": "#362137", "FIRST_QUARTILE": "#197987", "SECOND_QUARTILE": "#5
           "THIRD_QUARTILE": "#ff5362", "FOURTH_QUARTILE": "#fcee09"}
 paths = {level: [] for level in levels}
 total = 0
-days = 0
+days = set()
 for x, week in enumerate(calendar["weeks"]):
     for day in week["contributionDays"]:
         total += day["contributionCount"]
-        days += 1
+        days.add(day["date"])
         paths[day["contributionLevel"]].append(f'M{x*13} {day["weekday"]*12}h10v9H{x*13}z')
 
-if not 365 <= days <= 368 or total != calendar["totalContributions"] or len(repos) != page["totalCount"]:
+expected_days = today.replace(month=12, day=31).timetuple().tm_yday
+if (len(days) != expected_days or min(days) != f"{year}-01-01" or max(days) != f"{year}-12-31"
+        or total != calendar["totalContributions"] or len(repos) != page["totalCount"]):
     raise ValueError("Incomplete GitHub activity or repository data")
 signal = [f'<path fill="{levels[level]}" d="{"".join(cells)}"/>' for level, cells in paths.items() if cells]
 template = Template(Path(".github/character.svg.in").read_text(encoding="utf-8"))
-manila = timezone(timedelta(hours=8))
-svg = template.substitute(date=datetime.now(manila).date(), contributions=total,
+svg = template.substitute(date=today, year=year, contributions=total,
                           repos=len(repos), projects=f"{len(projects):02}",
                           languages="\n    ".join(languages), signal="\n    ".join(signal))
 Path("cyberpunk/character.svg").write_text(svg, encoding="utf-8")

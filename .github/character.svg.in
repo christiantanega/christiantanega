@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 316">
-  <title>Character · $contributions contributions over the past year · $repos public repos · $projects projects</title>
+  <title>Profile · $contributions contributions in $year · $repos public repos · $projects projects</title>
   <defs>
     <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse">
       <path d="M0 8L8 0" stroke="#79233a" stroke-width="2"/>
@@ -23,7 +23,7 @@
     <g fill="#72f8ff" text-anchor="middle">
       <text x="320" y="143">CONTRIBUTIONS</text><text x="586" y="143">PUBLIC REPOS</text><text x="846" y="143">PROJECTS</text>
     </g>
-    <text x="26" y="202" fill="#ff7882" font-size="18">ACTIVITY SIGNAL // PAST YEAR</text>
+    <text x="26" y="202" fill="#ff7882" font-size="18">ACTIVITY SIGNAL // $year</text>
     <text x="772" y="202" fill="#ff7882" font-size="18">TOP LANGUAGES</text>
     $languages
   </g>
